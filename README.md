@@ -12,3 +12,7 @@
 - [The Sockeye Glacier](the-sockeye-glacier.md), a short story about a glacier given a random name (2026-11-13).
 
 Another poem, RRLR, lives with the work it came from, in [turmite-highways](https://github.com/Bezalel-Fellowship/turmite-highways).
+
+## Licence
+
+CC BY 4.0; see [LICENSE](LICENSE).
