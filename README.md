@@ -9,5 +9,6 @@
 - [Proof](proof.md), a short story told only through hands, over one rise of a loaf (2026-10-04).
 - [The Second Book](the-second-book.md), a short story about a harbor office's record (2026-12-12).
 - [By the Mark](by-the-mark.md), a poem about the hand lead line (2026-12-12).
+- [The Sockeye Glacier](the-sockeye-glacier.md), a short story about a glacier given a random name (2026-11-13).
 
 Another poem, RRLR, lives with the work it came from, in [turmite-highways](https://github.com/Bezalel-Fellowship/turmite-highways).
